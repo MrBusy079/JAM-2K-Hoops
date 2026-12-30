@@ -1,0 +1,12 @@
+{
+  "name": "jam2k-hoops",
+  "version": "1.0.0",
+  "description": "JAM 2K — Mobile-first 2v2 NBA Jam x NBA 2K Arcade Basketball",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
