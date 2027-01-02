@@ -3,11 +3,11 @@
 A mobile-first, full-screen 2v2 basketball game blending the over-the-top arcade chaos of **NBA Jam** with the skill timing, badges, and broadcast polish of **NBA 2K**.
 
 - **Play in Browser (Live):** https://jam2k-hoops-ffltloeq5a-ue.a.run.app
-- **Download Android APK (v1.0.0):** [JAM-2K-Hoops.apk](https://github.com/MrBusy079/JAM-2K-Hoops/releases/download/v1.0.0/JAM-2K-Hoops.apk) (or `releases/JAM-2K-Hoops.apk` in this repo — runs 100% offline!)
+- **Download Android APK (v1.0.0):** [JAM-2K-Hoops.apk](https://github.com/MrBusy079/JAM-2K-Hoops/raw/main/releases/JAM-2K-Hoops.apk) (runs 100% offline!)
 
 ## Install on Android
 
-1. Download **`JAM-2K-Hoops.apk`** directly on your Android phone from the [v1.0.0 Release](https://github.com/MrBusy079/JAM-2K-Hoops/releases/tag/v1.0.0).
+1. Download **`JAM-2K-Hoops.apk`** directly on your Android phone: [Download APK](https://github.com/MrBusy079/JAM-2K-Hoops/raw/main/releases/JAM-2K-Hoops.apk).
 2. Tap the downloaded APK file and allow **Install unknown apps** if prompted.
 3. Launch **JAM 2K Hoops** from your home screen — works full-screen in portrait or landscape, even offline!
 
